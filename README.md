@@ -16,8 +16,8 @@ Aplikasi Android untuk menjelajahi koleksi buku klasik. Menampilkan daftar buku,
 
 ## Persyaratan
 
-- **Android Studio** Hedgehog (2023.1.1) atau lebih baru — [Download](https://developer.android.com/studio)
-- **Android SDK** API level 26 (Android 8.0) atau lebih tinggi
+- **Android Studio** Meerkat Feature Drop 2024.3.2 Patch 1 — [Download](https://developer.android.com/studio)
+- **Android SDK** API level 35
 - **Java 11** (sudah termasuk dalam Android Studio)
 - Perangkat/emulator Android minimal Android 8.0 (Oreo)
 
