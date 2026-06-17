@@ -1,4 +1,4 @@
-package com.example.dclassic_books;
+package com.dclassic.books;
 
 public class BookModel {
     public final String title;

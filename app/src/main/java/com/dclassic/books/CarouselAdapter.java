@@ -1,4 +1,4 @@
-package com.example.dclassic_books;
+package com.dclassic.books;
 
 import android.view.ViewGroup;
 import android.widget.ImageView;

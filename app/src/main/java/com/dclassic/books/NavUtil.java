@@ -1,4 +1,4 @@
-package com.example.dclassic_books;
+package com.dclassic.books;
 
 import android.app.Activity;
 import android.graphics.Typeface;

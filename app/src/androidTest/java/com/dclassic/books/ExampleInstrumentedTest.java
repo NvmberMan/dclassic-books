@@ -1,4 +1,4 @@
-package com.example.dclassic_books;
+package com.dclassic.books;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.example.dclassic_books", appContext.getPackageName());
+        assertEquals("com.dclassic.books", appContext.getPackageName());
     }
 }

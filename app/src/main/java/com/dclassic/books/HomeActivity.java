@@ -1,4 +1,4 @@
-package com.example.dclassic_books;
+package com.dclassic.books;
 
 import android.content.Intent;
 import android.content.SharedPreferences;

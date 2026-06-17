@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.dclassic_books"
+    namespace = "com.dclassic.books"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.dclassic_books"
+        applicationId = "com.dclassic.books"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
