@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">D\' Classics Books</string>
+    <string name="tagline">Your Classic Bookstore</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="sign_in_subtitle">Sign in to your account to continue.</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="hint_username">Enter your username</string>
+    <string name="hint_password">Enter your password</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="error_username_required">Username is required.</string>
+    <string name="error_password_required">Password is required.</string>
+    <string name="error_password_format">Password must be alphanumeric only.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_books">Books</string>
+    <string name="nav_store">Store</string>
+    <string name="nav_all_books">All Books</string>
+    <string name="nav_our_store">Our Store</string>
+    <string name="nav_log_out">Log Out</string>
+    <string name="featured_books">Featured Books</string>
+    <string name="our_stores">Our Stores</string>
+    <string name="see_all">See all</string>
+    <string name="tab_nonfiction">Non-Fiction</string>
+    <string name="tab_fiction">Fiction</string>
+    <string name="book_detail">Book Detail</string>
+    <string name="about_book">About This Book</string>
+    <string name="order_copy">Order a Physical Copy</string>
+    <string name="label_address">Delivery Address</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="hint_address">Enter your full delivery address…</string>
+    <string name="hint_phone">e.g. 08123456789</string>
+    <string name="btn_buy">Buy Now</string>
+    <string name="stores_subtitle">Find a D\' Classics near you</string>
+    <string name="get_directions">Get Directions</string>
+    <string name="error_address_required">Please enter your delivery address.</string>
+    <string name="error_phone_required">Please enter your phone number.</string>
+    <string name="error_phone_format">Phone number must contain digits only.</string>
+    <string name="dialog_success_title">Order Placed!</string>
+    <string name="dialog_success_msg">A confirmation email has been sent to your registered email address. Your book will be delivered soon.</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_error_title">Invalid Input</string>
+    <string name="logo_desc">D\' Classics Books</string>
+</resources>

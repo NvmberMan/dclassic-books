@@ -1,0 +1,168 @@
+{
+  "featured": [
+    {
+      "id": 1,
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "year": 1813,
+      "category": "fiction",
+      "coverFile": "covers/pride_and_prejudice.jpg",
+      "openLibraryKey": "/works/OL66554W",
+      "description": "Pride and Prejudice is an 1813 novel of manners written by Jane Austen. The novel follows the character development of Elizabeth Bennet, the dynamic protagonist of the book who learns about the repercussions of hasty judgments and comes to appreciate the difference between superficial goodness and actual goodness. Mr. Bennet, owner of the Longbourn estate in Hertfordshire, has five daughters, but his property is entailed and can only be passed to a male heir. His wife also lacks an inheritance, so his family faces becoming very poor upon his death. Thus, it is imperative that at least one of the girls marry well to support the others, which is a motivation that drives the plot."
+    },
+    {
+      "id": 2,
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "year": 161,
+      "category": "non-fiction",
+      "coverFile": "covers/meditations.jpg",
+      "openLibraryKey": "/works/OL1317211W",
+      "description": "Meditations is a collection of personal reflections and notes by the Roman Emperor Marcus Aurelius, offering a profound look into the philosophy of Stoicism. It was never intended for publication, making it a raw and intimate self-help manual for the emperor during his campaigns and rule. The central theme revolves around living a good, rational, and virtuous life in harmony with nature and the cosmos. Aurelius continually reminds himself that everything in the universe is constantly changing and fleeting, urging the reader to accept the impermanence of life and the inevitability of death. Ultimately, Meditations is a powerful, timeless guide on how to face adversity, manage emotions, maintain personal integrity, and find contentment through disciplined, rational self-examination and adherence to virtue."
+    },
+    {
+      "id": 3,
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "year": 1865,
+      "category": "fiction",
+      "coverFile": "covers/alice_in_wonderland.jpg",
+      "openLibraryKey": "/works/OL138052W",
+      "description": "Alice's Adventures in Wonderland is an 1865 English children's novel by Lewis Carroll. A young girl named Alice falls through a rabbit hole into a fantasy world of anthropomorphic creatures. It is seen as an example of the literary nonsense genre. One of the best-known works of Victorian literature, its narrative, structure, characters and imagery have had huge influence on popular culture and literature, especially in the fantasy genre."
+    },
+    {
+      "id": 4,
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "year": 500,
+      "category": "non-fiction",
+      "coverFile": "covers/the_art_of_war.jpg",
+      "openLibraryKey": "/works/OL244537W",
+      "description": "The Art of War is an ancient Chinese military treatise dating from the Late Spring and Autumn Period. The work, which is attributed to the ancient Chinese military strategist Sun Tzu, is composed of 13 chapters, each of which is devoted to one aspect of warfare. It is the definitive work on military strategy and tactics of its time, and today is recognized as an influential text on military strategy, business negotiations, and competitive strategy worldwide."
+    }
+  ],
+  "fiction": [
+    {
+      "id": 1,
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "year": 1813,
+      "category": "fiction",
+      "coverFile": "covers/pride_and_prejudice.jpg",
+      "openLibraryKey": "/works/OL66554W",
+      "description": "Pride and Prejudice is an 1813 novel of manners written by Jane Austen. The novel follows the character development of Elizabeth Bennet, the dynamic protagonist of the book who learns about the repercussions of hasty judgments and comes to appreciate the difference between superficial goodness and actual goodness. Mr. Bennet, owner of the Longbourn estate in Hertfordshire, has five daughters, but his property is entailed and can only be passed to a male heir. His wife also lacks an inheritance, so his family faces becoming very poor upon his death. Thus, it is imperative that at least one of the girls marry well to support the others, which is a motivation that drives the plot."
+    },
+    {
+      "id": 2,
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "year": 1865,
+      "category": "fiction",
+      "coverFile": "covers/alice_in_wonderland.jpg",
+      "openLibraryKey": "/works/OL138052W",
+      "description": "Alice's Adventures in Wonderland is an 1865 English children's novel by Lewis Carroll. A young girl named Alice falls through a rabbit hole into a fantasy world of anthropomorphic creatures. It is seen as an example of the literary nonsense genre. One of the best-known works of Victorian literature, its narrative, structure, characters and imagery have had huge influence on popular culture and literature, especially in the fantasy genre."
+    },
+    {
+      "id": 3,
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "year": 1890,
+      "category": "fiction",
+      "coverFile": "covers/picture_of_dorian_gray.jpg",
+      "openLibraryKey": "/works/OL8193416W",
+      "description": "The Picture of Dorian Gray is a philosophical novel by Irish writer Oscar Wilde. A shorter novella-length version was published in the July 1890 issue of the American periodical Lippincott's Monthly Magazine. Dorian Gray is a handsome young man who, after having his portrait painted, makes a Faustian wish that he will remain forever young while his portrait ages in his place. As his life descends into decadence and corruption, the portrait serves as a grotesque reflection of his moral degradation."
+    },
+    {
+      "id": 4,
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë",
+      "year": 1847,
+      "category": "fiction",
+      "coverFile": "covers/wuthering_heights.jpg",
+      "openLibraryKey": "/works/OL21177W",
+      "description": "Wuthering Heights is an 1847 novel by Emily Brontë, initially published under the pseudonym Ellis Bell. It concerns two families of the landed gentry living on the West Yorkshire moors, the Earnshaws and the Lintons, and their turbulent relationships with Earnshaw's adopted son, Heathcliff. The novel was influenced by Romanticism and Gothic fiction, and is a classic tale of passion, revenge, and social class."
+    },
+    {
+      "id": 5,
+      "title": "Adventures of Huckleberry Finn",
+      "author": "Mark Twain",
+      "year": 1884,
+      "category": "fiction",
+      "coverFile": "covers/huckleberry_finn.jpg",
+      "openLibraryKey": "/works/OL53908W",
+      "description": "Adventures of Huckleberry Finn is a novel by American author Mark Twain, first published in the United Kingdom in December 1884 and in the United States in February 1885. Commonly named among the Great American Novels, the work is among the first in major American literature to be written throughout in vernacular English. It is told in the first person by Huckleberry 'Huck' Finn, a mischievous boy who escapes his abusive father and embarks on a raft journey down the Mississippi River with Jim, a runaway slave, confronting themes of freedom, race, and morality."
+    },
+    {
+      "id": 6,
+      "title": "The Scarlet Letter",
+      "author": "Nathaniel Hawthorne",
+      "year": 1850,
+      "category": "fiction",
+      "coverFile": "covers/the_scarlet_letter.jpg",
+      "openLibraryKey": "/works/OL455305W",
+      "description": "A stark and allegorical tale of adultery, guilt, and social repression in Puritan New England, The Scarlet Letter is a foundational work of American literature. Nathaniel Hawthorne's exploration of the dichotomy between the public and private self, internal passion and external convention, gives us the unforgettable Hester Prynne, who discovers strength in the face of ostracism and emerges as a heroine ahead of her time."
+    }
+  ],
+  "nonFiction": [
+    {
+      "id": 1,
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "year": 161,
+      "category": "non-fiction",
+      "coverFile": "covers/meditations.jpg",
+      "openLibraryKey": "/works/OL1317211W",
+      "description": "Meditations is a collection of personal reflections and notes by the Roman Emperor Marcus Aurelius, offering a profound look into the philosophy of Stoicism. It was never intended for publication, making it a raw and intimate self-help manual for the emperor during his campaigns and rule. The central theme revolves around living a good, rational, and virtuous life in harmony with nature and the cosmos. Aurelius continually reminds himself that everything in the universe is constantly changing and fleeting, urging the reader to accept the impermanence of life and the inevitability of death. Ultimately, Meditations is a powerful, timeless guide on how to face adversity, manage emotions, maintain personal integrity, and find contentment through disciplined, rational self-examination and adherence to virtue."
+    },
+    {
+      "id": 2,
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "year": 500,
+      "category": "non-fiction",
+      "coverFile": "covers/the_art_of_war.jpg",
+      "openLibraryKey": "/works/OL244537W",
+      "description": "The Art of War is an ancient Chinese military treatise dating from the Late Spring and Autumn Period. The work, which is attributed to the ancient Chinese military strategist Sun Tzu, is composed of 13 chapters, each of which is devoted to one aspect of warfare. It is the definitive work on military strategy and tactics of its time, and today is recognized as an influential text on military strategy, business negotiations, and competitive strategy worldwide."
+    },
+    {
+      "id": 3,
+      "title": "Walden",
+      "author": "Henry David Thoreau",
+      "year": 1854,
+      "category": "non-fiction",
+      "coverFile": "covers/walden.jpg",
+      "openLibraryKey": "/works/OL55649W",
+      "description": "Walden is a book by American transcendentalist writer Henry David Thoreau, first published in 1854. The work documents Thoreau's two-year experiment living simply in a cabin near Walden Pond in Massachusetts, serving as a personal manifesto on self-reliance and spiritual exploration. The book combines scientific documentation — including detailed observations of plants, animals, and the pond's characteristics — with poetic reflection on nature and a philosophical meditation on human existence, solitude, and intentional living."
+    },
+    {
+      "id": 4,
+      "title": "On the Origin of Species",
+      "author": "Charles Darwin",
+      "year": 1859,
+      "category": "non-fiction",
+      "coverFile": "covers/on_the_origin_of_species.jpg",
+      "openLibraryKey": "/works/OL515051W",
+      "description": "On the Origin of Species is Charles Darwin's seminal work laying the foundations for the principles of evolutionary biology via natural selection, based on evidence that he collected during his expedition on HMS Beagle in the 1830s. Darwin argues that all species of life have descended from common ancestors and that the branching pattern of evolution results from natural selection, in which the struggle for existence functions similarly to the artificial selection involved in selective breeding."
+    },
+    {
+      "id": 5,
+      "title": "Tao Te Ching",
+      "author": "Laozi",
+      "year": 400,
+      "category": "non-fiction",
+      "coverFile": "covers/tao_te_ching.jpg",
+      "openLibraryKey": "/works/OL45499W",
+      "description": "The Tao Te Ching is a classical Chinese text written by the sage Laozi. It is a foundational text of Taoism and has profoundly influenced Chinese philosophy, religion, and culture. Within ancient Chinese, a single character possesses a broad, and sometimes contradictory, range of meanings. The Tao Te Ching ranks behind only the Bible as the most widely translated book in the world. It teaches the path of effortless action, humility, and living in harmony with the natural order of the universe."
+    },
+    {
+      "id": 6,
+      "title": "The Republic",
+      "author": "Plato",
+      "year": 375,
+      "category": "non-fiction",
+      "coverFile": "covers/the_republic.jpg",
+      "openLibraryKey": "/works/OL51831W",
+      "description": "The Republic is Plato's most famous work and one of the seminal texts of Western philosophy and politics. The characters in this Socratic dialogue — including Socrates himself — discuss whether the just or unjust man is happier. Through a wide-ranging inquiry into the nature of justice, Plato constructs the blueprint for an ideal state governed by philosopher-kings, and argues that the just life is far more fulfilling than the unjust one. It remains one of the most influential works in the history of philosophy."
+    }
+  ]
+}
