@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "com.dclassic.books"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.dclassic.books"

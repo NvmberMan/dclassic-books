@@ -4,7 +4,9 @@ Aplikasi Android untuk menjelajahi koleksi buku klasik. Menampilkan daftar buku,
 
 ## Screenshots
 
-> *(Tambahkan screenshot app kamu di sini)*
+| Home | Books | Book Detail |
+|------|-------|-------------|
+| ![Home](screenshots/image%204.png) | ![Books](screenshots/image%206.png) | ![Book Detail](screenshots/image%2010.png) |
 
 ## Fitur
 
